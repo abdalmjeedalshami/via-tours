@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8C42"/>
+      <stop offset="100%" stop-color="#FF5E00"/>
+    </linearGradient>
+  </defs>
+  <!-- No white rectangle anymore – background is transparent -->
+  <circle cx="256" cy="256" r="220" fill="url(#orangeGrad)" stroke="#FFB347" stroke-width="8"/>
+  <!-- Stylized globe grid (simple latitude/longitude lines) -->
+  <circle cx="256" cy="256" r="100" fill="none" stroke="#FFF5E6" stroke-width="4" stroke-dasharray="6 6"/>
+  <ellipse cx="256" cy="256" rx="120" ry="40" fill="none" stroke="#FFF5E6" stroke-width="3"/>
+  <ellipse cx="256" cy="256" rx="120" ry="40" transform="rotate(60,256,256)" fill="none" stroke="#FFF5E6" stroke-width="3"/>
+  <ellipse cx="256" cy="256" rx="120" ry="40" transform="rotate(120,256,256)" fill="none" stroke="#FFF5E6" stroke-width="3"/>
+  <!-- Compass needle (V shape) -->
+  <path d="M256 140 L280 200 L256 320 L232 200 Z" fill="#FFF5E6" stroke="#FF8C42" stroke-width="4"/>
+  <circle cx="256" cy="200" r="18" fill="#FFB347" stroke="#FFF5E6" stroke-width="3"/>
+  <!-- Stylized "Via Tours" text -->
+  <text x="256" y="430" font-family="'Poppins', 'Montserrat', 'Arial', sans-serif" font-size="42" font-weight="bold" text-anchor="middle" fill="#FFF5E6" letter-spacing="2">VIA TOURS</text>
+</svg>
