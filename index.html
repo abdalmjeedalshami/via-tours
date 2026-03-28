@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/style/style.css" />
+    <link rel="stylesheet" href="assets/style/style_rtl.css">
+  <body id="bodyPage">
+    <div id="loading">
+        
+            <span class="loader"></span>
+        
+    </div>
+
+    <header class="mainContent">
+      <nav
+        class="my-nav-bar container-fluid py-2 absolute-lg top-0 start-0 end-0 w-100"
+        style="z-index: 2"
+      >
+        <div class="container">
+          <div
+            class="d-flex flex-wrap justify-content-between align-items-center"
+          >
+            <!-- Left: Search -->
+            <div class="flex-grow-1 mb-2 mb-md-0">
+              <a class="text-white" href="" style="text-decoration: none"
+                >Search destinations or activities</a
+              >
+            </div>
+
+            <!-- Center: Logo -->
+            <div class="flex-grow-1 text-center mb-2 mb-md-0 fw-bold">
+              <a class="text-white" href="" style="text-decoration: none"
+                >ViaTours</a
+              >
+            </div>
+
+            <!-- Right: Navigation -->
+            <div class="right-nav flex-grow-1">
+              <ul
+                class="nav justify-content-center justify-content-md-end nav-pills p-0"
+              >
+                <li class="nav-item">
+                  <a class="nav-link active rounded-4" href="#">USD</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Sign up</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Log in</a>
+                </li>
+                <li class="nav-item">
+                  <button id="dirToggleBtn" class="btn btn-outline-light btn-sm h-100">RTL</button>
+                </li>
+                <li class="nav-item">
+                  <button id="changeMode" class="btn btn-outline-light btn-sm h-100">Dark Mode</button>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-slider container-fluid p-0">
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div><a href="">
+                  <img src="assets/imgs/images/header_background.png" alt="asd" />
+                  <div class="slide-content">
+                    <p class="my-color-white" data-aos="fade-up">
+                      Search, compare and book 15,000+ multiday tours all over the
+                      world.
+                    </p>
+                    <h1 data-aos="fade-up">Tours and Trip packages,Globally</h1>
+                  </div>
+              </a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div>
+                <img src="assets/imgs/images/header_background.png" alt="asd" />
+                <div class="slide-content">
+                  <p class="my-color-white">
+                    Search, compare and book 15,000+ multiday tours all over the
+                    world.
+                  </p>
+                  <h1>Tours and Trip packages,Globally</h1>
+                </div>
+              </div>
+            </div><a href="">
+              
+              <div class="swiper-slide">
+                <div>
+                  <img src="assets/imgs/images/header_background.png" alt="asd" />
+                  <div class="slide-content">
+                    <p class="my-color-white">
+                      Search, compare and book 15,000+ multiday tours all over the
+                      world.
+                    </p>
+                    <h1>Tours and Trip packages,Globally</h1>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div>
+                  <img src="assets/imgs/images/header_background.png" alt="asd" />
+                  <div class="slide-content">
+                    <p class="my-color-white">
+                      Search, compare and book 15,000+ multiday tours all over the
+                      world.
+                    </p>
+                    <h1>Tours and Trip packages,Globally</h1>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div>
+                  <img src="assets/imgs/images/header_background.png" alt="asd" />
+                  <div class="slide-content">
+                    <p class="my-color-white">
+                      Search, compare and book 15,000+ multiday tours all over the
+                      world.
+                    </p>
+                    <h1>Tours and Trip packages,Globally</h1>
+                  </div>
+                </div>
+              </div>
+                        </div>
+                        <div
+              class="swiper-button-next border rounded-5 me-4"
+              style="width: 50px; height: 50px"
+                        ></div>
+                        <div
+              class="swiper-button-prev border rounded-5 ms-4"
+              style="width: 50px; height: 50px"
+                        ></div>
+            </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="mainContent">
+      <div class="trips-container body-background pb-5">
+        <div class="container d-flex justify-content-center">
+          <div
+            data-aos="fade-up"
+            class="body-banner container rounded-5 py-1 px-3 px-md-5 move-up-lg"
+            style="z-index: 3"
+          >
+            <div class="row gy-3 align-items-center">
+              <!-- Item 1 -->
+              <div class="col-12 col-md-3">
+                <a href="">
+                  <div class="d-flex gap-2 align-items-center">
+                    <div
+                      class="d-flex justify-content-center align-items-center"
+                    >
+                      <div class="profile"></div>
+                    </div>
+                    <div class="d-flex flex-column">
+                      <strong>Where</strong>
+                      <p class="m-0 p-0">Search destinations</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="col-12 col-md-3">
+                <a href="">
+                  <div class="d-flex gap-2 align-items-center">
+                    <div
+                      class="d-flex justify-content-center align-items-center"
+                    >
+                      <div class="profile"></div>
+                    </div>
+                    <div class="d-flex flex-column">
+                      <strong>Where</strong>
+                      <p class="m-0 p-0">Search destinations</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="col-12 col-md-3">
+                <a href="">
+                  <div class="d-flex gap-2 align-items-center">
+                    <div
+                      class="d-flex justify-content-center align-items-center"
+                    >
+                      <div class="profile"></div>
+                    </div>
+                    <div class="d-flex flex-column">
+                      <strong>Where</strong>
+                      <p class="m-0 p-0">Search destinations</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Search Button -->
+              <div class="search-btn col-12 col-md-3">
+                <a href="">
+                  <div
+                    class="my-btn rounded-5 d-flex justify-content-center align-items-center py-2"
+                  >
+                    Search
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trips container mt-5" data-aos="fade-down">
+          <div
+            class="d-flex flex-column flex-lg-row justify-content-between align-items-center gap-3"
+          >
+            <!-- Title -->
+            <h3 class="my-color-black text-center text-lg-start m-0">
+              Featured Trips
+            </h3>
+
+            <!-- Navigation Pills -->
+            <div class="d-flex justify-content-center align-items-center">
+              <ul class="nav nav-pills flex-wrap justify-content-center">
+                <li class="nav-item">
+                  <a class="nav-link active rounded-4" href="#">Adventure</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Nature</a>
+                </li>
+                <li class="nav-item button my-color-black">
+                  <a class="nav-link" href="#">Food</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="trip-swiper-container container-fluid mt-4 pe-0">
+          <!-- Swiper -->
+          <div class="swiper tripsSwiper">
+            <div class="swiper-wrapper">
+              <div
+                class="swiper-slide bg-transparent asdf"
+                data-aos="fade-right"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <a href="" class="">
+                  <div
+                    class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                  >
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                    />
+                    <div
+                      class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                    >
+                      <p>Paris, France</p>
+                      <strong
+                        >Centipede Tour - Guided Arizona Desert Tour by
+                        ATV</strong
+                      >
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div
+                class="swiper-slide bg-transparent"
+                data-aos="fade-right"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <a href="">
+                  <div
+                    class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                  >
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                    />
+                    <div
+                      class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                    >
+                      <p>Paris, France</p>
+                      <strong
+                        >Centipede Tour - Guided Arizona Desert Tour by
+                        ATV</strong
+                      >
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div
+                class="swiper-slide bg-transparent"
+                data-aos="fade-right"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <a href="">
+                  <div
+                    class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                  >
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                    />
+                    <div
+                      class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                    >
+                      <p>Paris, France</p>
+                      <strong
+                        >Centipede Tour - Guided Arizona Desert Tour by
+                        ATV</strong
+                      >
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div
+                class="swiper-slide bg-transparent"
+                data-aos="fade-right"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <a href="">
+                  <div
+                    class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                  >
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                    />
+                    <div
+                      class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                    >
+                      <p>Paris, France</p>
+                      <strong
+                        >Centipede Tour - Guided Arizona Desert Tour by
+                        ATV</strong
+                      >
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div
+                class="swiper-slide bg-transparent"
+                data-aos="fade-right"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <a href="">
+                  <div
+                    class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                  >
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                    />
+                    <div
+                      class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                    >
+                      <p>Paris, France</p>
+                      <strong
+                        >Centipede Tour - Guided Arizona Desert Tour by
+                        ATV</strong
+                      >
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div
+                class="swiper-slide bg-transparent"
+                data-aos="fade-right"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <a href="">
+                  <div
+                    class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                  >
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                    />
+                    <div
+                      class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                    >
+                      <p>Paris, France</p>
+                      <strong
+                        >Centipede Tour - Guided Arizona Desert Tour by
+                        ATV</strong
+                      >
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div
+                class="swiper-slide bg-transparent"
+                data-aos="fade-right"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <a href="">
+                  <div
+                    class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                  >
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                    />
+                    <div
+                      class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                    >
+                      <p>Paris, France</p>
+                      <strong
+                        >Centipede Tour - Guided Arizona Desert Tour by
+                        ATV</strong
+                      >
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div
+                class="swiper-slide bg-transparent"
+                data-aos="fade-right"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <a href="">
+                  <div
+                    class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                  >
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                    />
+                    <div
+                      class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                    >
+                      <p>Paris, France</p>
+                      <strong
+                        >Centipede Tour - Guided Arizona Desert Tour by
+                        ATV</strong
+                      >
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trending container mt-5">
+        <div class="d-flex justify-content-between align-items-center">
+          <h3
+            class="my-color-black"
+            data-aos="fade-right"
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine"
+          >
+            Trending Destinations
+          </h3>
+          <div
+            class="d-flex justify-content-center align-items-center"
+            data-aos="fade-left"
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine"
+          >
+            <ul class="nav nav-pills">
+              <li class="nav-item">
+                <a
+                  class="nav-link active rounded-4"
+                  aria-current="page"
+                  href="#"
+                  >See all</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="container-fluid mt-5">
+          <div class="row align-items-stretch">
+            <!-- Left Column -->
+            <div
+              class="col-md-4 d-flex flex-column px-0"
+              data-aos="fade-right"
+              data-aos-offset="300"
+              data-aos-easing="ease-in-sine"
+            >
+              <div class="row mb-2 flex-fill">
+                <div iv class="col-md-12">
+                  <a href="">
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                      class="img-fluid w-100 h-100 rounded-3"
+                      style="object-fit: cover"
+                    />
+                  </a>
+                </div>
+              </div>
+              <div class="row flex-fill">
+                <div class="col-md-12">
+                  <a href="">
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                      class="img-fluid w-100 h-100 rounded-3"
+                      style="object-fit: cover"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Middle Column -->
+            <div class="col-md-4 d-flex flex-column">
+              <div
+                class="row mb-2 flex-fill"
+                data-aos="fade-down"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <div class="col-md-12">
+                  <a href="">
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                      class="img-fluid w-100 h-100 rounded-3"
+                      style="object-fit: cover"
+                    />
+                  </a>
+                </div>
+              </div>
+
+              <div
+                class="row flex-fill"
+                data-aos="fade-up"
+                data-aos-offset="300"
+                data-aos-easing="ease-in-sine"
+              >
+                <div class="col-md-6" style="padding-inline-end: 1px;">
+                  <a href="">
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                      class="img-fluid w-100 h-100 rounded-3"
+                      style="object-fit: cover"
+                    />
+                  </a>
+                </div>
+                <div class="col-md-6" style="padding-inline-start: 10px;">
+                  <a href="">
+                    <img
+                      src="assets/imgs/images/header_background.png"
+                      alt="asd"
+                      class="img-fluid w-100 h-100 rounded-3"
+                      style="object-fit: cover"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column -->
+            <div
+              class="col-md-4 d-flex flex-column px-0"
+              data-aos="fade-left"
+              data-aos-offset="300"
+              data-aos-easing="ease-in-sine"
+            >
+              <div class="h-100">
+                <a href="">
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    alt="asd"
+                    class="img-fluid w-100 h-100 rounded-3"
+                    style="object-fit: cover"
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="grab container my-5"
+        data-aos="fade-up"
+        data-aos-offset="300"
+        data-aos-easing="ease-in-sine"
+      >
+        <div class="row promo-section shadow">
+          <!-- Text Section -->
+          <div
+            class="col-md-6 d-flex flex-column justify-content-center align-items-start p-5 promo-text order-sm-2 order-lg-1 order-md-1"
+          >
+            <h2 class="text-black">
+              Grab up to <span class="highlight">35% off</span><br />
+              on your favorite Destination
+            </h2>
+            <p class="mt-3">Limited time offer, don't miss the opportunity</p>
+
+            <div class="book-btn">
+              <a
+                href="#"
+                class="btn btn-custom mt-4 px-4 py-2 rounded-3 text-white search-btn"
+                >Book Now</a
+              >
+            </div>
+          </div>
+
+          <!-- Image Section (First on Small Screens) -->
+          <div class="col-md-6 p-0 order-sm-1">
+            <img
+              src="assets/imgs/images/header_background.png"
+              alt="Hot Air Balloons"
+              class="promo-img"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="container my-5 px-lg-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h3 class="fw-bold text-dark">Top Attractions</h3>
+          <a href="#" class="text-dark text-decoration-none">See all</a>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <!-- Column 1 -->
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="Colosseum"
+                />
+                <div>
+                  <div class="fw-medium text-dark">Colosseum</div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="Eiffel Tower"
+                />
+                <div>
+                  <div class="fw-medium text-dark">Eiffel Tower</div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="Stonehenge"
+                />
+                <div>
+                  <div class="fw-medium text-dark">Stonehenge</div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-4">
+            <!-- Column 2 -->
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="Statue of Liberty"
+                />
+                <div>
+                  <div class="fw-medium text-dark">Statue of Liberty</div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="Tower of London"
+                />
+                <div>
+                  <div class="fw-medium text-dark">Tower of London</div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="Antelope Canyon"
+                />
+                <div>
+                  <div class="fw-medium text-dark">Antelope Canyon</div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-4">
+            <!-- Column 3 -->
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="Vatican Museums"
+                />
+                <div>
+                  <div class="fw-medium text-dark">Vatican Museums</div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="National September 11 Memorial"
+                />
+                <div>
+                  <div class="fw-medium text-dark">
+                    National September 11 Memorial
+                  </div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+            <a href="">
+              <div class="d-flex align-items-center mb-4 gap-2">
+                <img
+                  src="assets/imgs/images/header_background.png"
+                  class="rounded-3"
+                  width="70"
+                  height="70"
+                  alt="Louvre"
+                />
+                <div>
+                  <div class="fw-medium text-dark">Louvre</div>
+                  <div class="text-muted small">100+ Tours</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container text-center testimonial-container">
+        <h4 class="fw-bold text-dark mb-5">Customer Reviews</h4>
+
+        <!-- Background blurred avatars -->
+        <img
+          src="assets/imgs/images/header_background.png"
+          class="blurred-avatar"
+          style="top: 10%; left: 10%"
+        />
+        <img
+          src="assets/imgs/images/header_background.png"
+          class="blurred-avatar"
+          style="top: 20%; left: 30%"
+        />
+        <img
+          src="assets/imgs/images/header_background.png"
+          class="blurred-avatar"
+          style="top: 80%; left: 15%"
+        />
+        <img
+          src="assets/imgs/images/header_background.png"
+          class="blurred-avatar"
+          style="top: 15%; right: 20%"
+        />
+        <img
+          src="assets/imgs/images/header_background.png"
+          class="blurred-avatar"
+          style="bottom: 20%; right: 10%"
+        />
+        <img
+          src="assets/imgs/images/header_background.png"
+          class="blurred-avatar"
+          style="bottom: 10%; right: 35%"
+        />
+
+        <!-- Carousel -->
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="d-flex flex-column align-items-center">
+                <div class="position-relative mb-3">
+                  <span class="quote-icon">❝</span>
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    class="review-avatar"
+                  />
+                </div>
+                <p class="my-color-main fw-semibold mb-1">Excellent Service!</p>
+                <p class="text-dark px-3 px-lg-5 px-md-5" style="width: 50%">
+                  I had an amazing experience with this company. The service was
+                  top-notch, and the staff was incredibly friendly. I highly
+                  recommend them!
+                </p>
+                <div class="text-center mt-2">
+                  <h6 class="mb-0">John Smith</h6>
+                  <small class="text-muted">Traveler</small>
+                </div>
+              </div>
+            </div>
+
+            <!-- Add more slides below by duplicating -->
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="d-flex flex-column align-items-center">
+                <div class="position-relative mb-3">
+                  <span class="quote-icon">❝</span>
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    class="review-avatar"
+                  />
+                </div>
+                <p class="text-warning fw-semibold mb-1">Great Experience!</p>
+                <p class="text-dark px-3 px-md-5" style="width: 50%">
+                  I had an amazing experience with this company. The service was
+                  top-notch, and the staff was incredibly friendly. I highly
+                  recommend them!
+                </p>
+                <div class="text-center mt-2">
+                  <h6 class="mb-0">Emma Wilson</h6>
+                  <small class="text-muted">Tourist</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Indicators -->
+          <div class="carousel-indicators testimonial-carousel-indicators mt-4">
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="1"
+            ></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="popular mt-5">
+        <div class="container px-3">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <h3 class="fw-bold text-dark">Find Popular Tours</h3>
+          </div>
+          <div class="row g-3">
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <a href="">
+                <div
+                  class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                >
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    alt="Tour Image"
+                    class="img-fluid"
+                  />
+                  <div
+                    class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                  >
+                    <p>Paris, France</p>
+                    <strong
+                      >Centipede Tour - Guided Arizona Desert Tour by ATV</strong
+                    >
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <a href="">
+                <div
+                  class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                >
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    alt="Tour Image"
+                    class="img-fluid"
+                  />
+                  <div
+                    class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                  >
+                    <p>Paris, France</p>
+                    <strong
+                      >Centipede Tour - Guided Arizona Desert Tour by ATV</strong
+                    >
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <a href="">
+                <div
+                  class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                >
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    alt="Tour Image"
+                    class="img-fluid"
+                  />
+                  <div
+                    class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                  >
+                    <p>Paris, France</p>
+                    <strong
+                      >Centipede Tour - Guided Arizona Desert Tour by ATV</strong
+                    >
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <a href="">
+                <div
+                  class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                >
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    alt="Tour Image"
+                    class="img-fluid"
+                  />
+                  <div
+                    class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                  >
+                    <p>Paris, France</p>
+                    <strong
+                      >Centipede Tour - Guided Arizona Desert Tour by ATV</strong
+                    >
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="offer container my-5">
+        <div
+          class="row promo-section shadow p-4 text-white"
+          style="
+            background-image: url('assets/imgs/images/Frame.png');
+            background-size: cover;
+            background-position: center;
+          "
+        >
+          <!-- Text Section -->
+          <div
+            class="col-md-6 d-flex flex-column justify-content-center align-items-start p-5 promo-text order-2 order-sm-2 order-lg-1 order-md-1"
+          >
+            <h2>Get 5% off your 1st app booking</h2>
+            <p class="mt-3">
+              Booking's better on the app. Use promo code
+              <strong>"TourBooking"</strong> to save!
+            </p>
+            <p>Get a magic link sent to your email</p>
+
+            <div class="input-group promo-input-group mt-3">
+              <input
+                type="email"
+                class="form-control promo-email-input"
+                placeholder="Email"
+                aria-label="Email"
+              />
+              <button
+                class="btn promo-send-btn ms-1 text-dark bg-white rounded-3"
+                type="button"
+              >
+                Send
+              </button>
+            </div>
+          </div>
+
+          <!-- Image Section (First on Small Screens) -->
+          <div class="col-md-6 p-0 order-sm-1">
+            <img
+              src="assets/imgs/images/png-png.png"
+              alt="Hot Air Balloons"
+              class="promo-img img-fluid"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="articles mt-5">
+        <div class="container px-3">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <h3 class="fw-bold text-dark">Travel Articles</h3>
+          </div>
+          <div class="row g-3">
+            <div class="col-sm-6 col-md-4">
+              <a href="">
+                <div
+                  class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                >
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    alt="asd"
+                    class="img-fluid"
+                  />
+                  <div
+                    class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                  >
+                    <p>Paris, France</p>
+                    <strong
+                      >Centipede Tour - Guided Arizona Desert Tour by ATV</strong
+                    >
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-sm-6 col-md-4">
+              <a href="">
+                <div
+                  class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                >
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    alt="asd"
+                    class="img-fluid"
+                  />
+                  <div
+                    class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                  >
+                    <p>Paris, France</p>
+                    <strong
+                      >Centipede Tour - Guided Arizona Desert Tour by ATV</strong
+                    >
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-sm-6 col-md-4">
+              <a href="">
+                <div
+                  class="trip-card rounded-2 overflow-hidden my-background-color-white"
+                >
+                  <img
+                    src="assets/imgs/images/header_background.png"
+                    alt="asd"
+                    class="img-fluid"
+                  />
+                  <div
+                    class="trip-card-content py-4 px-3 d-flex flex-column align-items-start"
+                  >
+                    <p>Paris, France</p>
+                    <strong
+                      >Centipede Tour - Guided Arizona Desert Tour by ATV</strong
+                    >
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer text-center mainContent">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-6 text-black">
+            <strong
+              >Speak to our expert at<span class="my-color-main"
+                >1-800-453-6744</span
+              ></strong
+            >
+          </div>
+          <div class="col-6 text-black"><strong>Follow Us</strong></div>
+        </div>
+        <div class="row">
+          <div class="contact col-md-3">
+            <h5 class="text-black">Contact</h5>
+            <p>328 Queensberry Street, North Melbourne VIC3051, Australia.</p>
+            <a href="">hi@viatours.com</a>
+          </div>
+          <div class="company col-md-3">
+            <h5 class="text-black">Company</h5>
+            <ul class="list-unstyled p-0">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Tourz Reviews</a></li>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Travel Guides</a></li>
+              <li><a href="#">Data Policy</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">Legal</a></li>
+              <li><a href="#">Sitemap</a></li>
+            </ul>
+          </div>
+          <div class="support col-md-3">
+            <h5 class="text-black">Support</h5>
+            <ul class="list-unstyled p-0">
+              <li><a href="#">Get in Touch</a></li>
+              <li><a href="#">Help center</a></li>
+              <li><a href="#">Live chat</a></li>
+              <li><a href="#">How it works</a></li>
+            </ul>
+          </div>
+          <div class="newslatter col-md-3">
+            <h5 class="text-black">Newslatter</h5>
+            <p>Subscribe to the free newsletter and stay up to date</p>
+            <div
+              class="input-group promo-input-group mt-3 border rounded-2 mb-4"
+            >
+              <input
+                type="email"
+                class="form-control promo-email-input"
+                placeholder="Email"
+                aria-label="Email"
+              />
+              <button
+                class="btn promo-send-btn ms-1"
+                type="button"
+                style="background-color: white"
+              >
+                Send
+              </button>
+            </div>
+            <h5 class="text-black">Mobile Apps</h5>
+            <ul>
+              <li><a href="#" class="me-3">iOS App</a></li>
+              <li><a href="#" class="me-3">Android App</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr class="bg-light" />
+        <p class="mb-0">&copy; 2025 YourCompany. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Optional Bootstrap JS (for components like modals) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+
+      const swiper_trips = new Swiper(".tripsSwiper", {
+        slidesPerView: 1,
+        spaceBetween: 16,
+        
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          576: {
+            slidesPerView: 2,
+          },
+          768: {
+            slidesPerView: 3,
+          },
+          992: {
+            slidesPerView: 4,
+          },
+          1200: {
+            slidesPerView: 5,
+          },
+        },
+      });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init(); // Initialize AOS
+    </script>
+
+    <script>
+      const btn = document.getElementById("dirToggleBtn");
+      btn.addEventListener("click", () => {
+      const html = document.documentElement;
+      const isLTR = html.getAttribute("dir") === "ltr" || !html.hasAttribute("dir");
+
+      html.setAttribute("dir", isLTR ? "rtl" : "ltr");
+      html.setAttribute("lang", isLTR ? "ar" : "en");
+      btn.textContent = isLTR ? "LTR" : "RTL";
+      });
+    </script>
+
+    <script>
+      // toggling mode class
+
+let changeMode = document.getElementById('changeMode')
+let bodyPage = document.getElementById('bodyPage')
+
+let loading = document.getElementById('loading')
+let mainContent = document.querySelectorAll('.mainContent')
+
+
+function displayContent(){
+    loading.style.display = "none"
+    mainContent.forEach((element) => element.style.display = 'block')
+    mainContent.style.display = "block"
+}
+
+function ColorModeFun(){
+    let Mode = localStorage.getItem('colorMode')
+    if (Mode !== 'dark') {
+        // console.log('is not dark')
+        bodyPage.classList.remove('dark')
+
+        changeMode.textContent = "Dark Mode"
+    } else {
+        // console.log('it is dark mode')
+        bodyPage.classList.add('dark')
+
+        changeMode.textContent = "Light Mode"
+    }
+}
+
+setTimeout( function(){
+    ColorModeFun()
+    displayContent()
+} , 3250)
+
+changeMode.addEventListener('click', function () {
+
+    // bodyPage.classList.toggle('dark')
+
+    let Mode = localStorage.getItem('colorMode')
+
+    if (Mode !== 'dark') {
+
+        localStorage.setItem('colorMode', 'dark')
+        bodyPage.classList.add('dark')
+
+        changeMode.textContent = "Light Mode"
+
+    } else {
+        
+        localStorage.setItem('colorMode', 'light')
+        bodyPage.classList.remove('dark')
+
+        changeMode.textContent = "Dark Mode"
+    }
+}
+)
+    </script>
+
+  </body>
+</html>
